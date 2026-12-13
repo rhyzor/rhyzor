@@ -3,11 +3,11 @@
 
 <img src="https://i.pinimg.com/1200x/4b/c7/f3/4bc7f3a5260935e51a3a9fca3a4ebb7f.jpg" />
 
-### 🐧 OS:
+###  OS:
 [![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)](#)
 [![macOS](https://img.shields.io/badge/macOS-000000?logo=apple&logoColor=F0F0F0)](#)
 [![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D6?logo=windows11&logoColor=white)](#)
-### 🛠️ Languages and Tools:
+###  Languages and Tools:
 <p align="left">
   <!-- Core -->
   
